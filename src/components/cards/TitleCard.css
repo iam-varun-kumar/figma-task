@@ -1,0 +1,24 @@
+.title-card-div {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 16px;
+    width: 150px;
+    height: 40px;
+}
+
+.black-box {
+    width: 20px;
+    height: 40px;
+    border-radius: 4px;
+    background-color: black;
+}
+
+.title-text {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 20px;
+    color: #000000;
+}
