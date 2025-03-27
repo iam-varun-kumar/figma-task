@@ -1,0 +1,16 @@
+.roadmap-div {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 0px;
+    gap: 12px;
+    position: absolute;
+    width: 455px;
+    height: 21px;
+    left: 135px;
+    top: 222px;
+}
+
+.dark-text {
+    margin: 0
+}
