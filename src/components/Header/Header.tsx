@@ -1,10 +1,16 @@
-import { CartBox, CartImage, HeaderBottomLine, HeaderBottomLineBox, HeaderBox, HeaderIconSection, HeaderListItem, HeaderLogo, HeaderSearchBox, HeaderSearchItemBox, HeaderTextItemList, HeaderTextSection, IconList, SearchIcon, SearchIconImage, SearchText, Wishlist, WishlistImage } from "./Header.Styles"
+import { CartBox, CartImage, HeaderBottomLine, HeaderBottomLineBox, HeaderBox, HeaderIconSection, HeaderListItem, HeaderLogo, HeaderSearchBox, HeaderSearchItemBox, HeaderTextItemList, HeaderTextSection, IconList, SearchIcon, SearchIconImage, SearchText, UserIcon, Wishlist, WishlistImage } from "./Header.Styles"
 import logo from '../../assets/logo.svg'
 import searchicon from '../../assets/searchicon.svg'
 import wishlist from '../../assets/wishlist.svg'
 import cart from '../../assets/cart.svg'
+import user from '../../assets/user.svg'
+import { useNavigate } from "react-router-dom"
 
 const Header = () => {
+  const navigate = useNavigate();
+  const handleclick = () => {
+      navigate('/cart');
+  }
 
     const headerListItems = ["Home", "Contact", "About", "Signup"]
   return (
@@ -33,9 +39,10 @@ const Header = () => {
             <Wishlist>
               <WishlistImage src={wishlist} alt="wishlist"/>
             </Wishlist>
-            <CartBox>
+            <CartBox onClick={handleclick}>
               <CartImage src={cart} alt='cart' />
             </CartBox>
+            <UserIcon src={user} alt='user' />
           </IconList>
         </HeaderIconSection>
       </HeaderBox>

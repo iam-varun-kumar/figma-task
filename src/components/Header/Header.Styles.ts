@@ -141,6 +141,7 @@ export const IconList = styled.div`
     flex: none;
     order: 1;
     flex-grow: 0;
+    margin-left:15px
 `
 
 export const Wishlist = styled.div`
@@ -165,6 +166,8 @@ export const WishlistImage = styled.img`
     right: 0%;
     top: 0%;
     bottom: 0%;
+    width: 28px;
+    height: 28px;
 `
 
 export const CartImage = styled.img`
@@ -172,8 +175,16 @@ export const CartImage = styled.img`
     right: 0%;
     top: 0%;
     bottom: 0%;
-    width: 32;
-    height: 32;
+    width: 32px;
+    height: 32px;
+`
+
+export const UserIcon = styled.img`
+    width: 32px;
+    height: 32px;
+    flex: none;
+    order: 2;
+    flex-grow: 0;
 `
 
 export const HeaderBottomLineBox = styled.div`
