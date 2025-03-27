@@ -1,0 +1,13 @@
+.arrows-div {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    padding: 0px;
+    gap: 8px;
+    width: 100px;
+    height: 46px;
+}
+
+.arrow-img {
+    cursor: pointer;
+}
