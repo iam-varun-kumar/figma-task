@@ -1,0 +1,36 @@
+.category-card-div {
+    box-sizing: border-box;
+    width: 170px;
+    height: 145px;
+    border: 1px solid rgba(0, 0, 0, 0.3);
+    border-radius: 4px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-top: 15px;
+    cursor: pointer;
+}
+
+.highlight-div {
+    background-color: black;
+}
+
+.category-img {
+    width: 56px;
+    height: 56px;
+
+}
+
+.category-text {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    color: #000000;
+}
+
+.highlight-div-text {
+    color: white
+}
