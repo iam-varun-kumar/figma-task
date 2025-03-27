@@ -1,0 +1,160 @@
+.item-card-div {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0px;
+    gap: 16px;
+    width: 270px;
+    height: 350px;
+    
+}
+
+.item-card-img-div {
+    width: 270px;
+    height: 250px;
+    background: #F5F5F5;
+    border-radius: 4px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.item-card-img {
+    width: 190px;
+    height: 180px;
+    margin-left: 30px;
+    margin-top:60px;
+}
+
+.item-img {
+    width: 172px;
+    height: 152px;
+}
+
+.discount-div {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 4px 12px;
+    gap: 10px;
+    position: absolute;
+    width: 50px;
+    height: 26px;
+    background: #000000;
+    border-radius: 4px;
+    margin-bottom: 195px;
+    margin-right: 170px;
+}
+
+.discount-text-1 {
+    position: absolute;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 300;
+    font-size: 12px;
+    line-height: 18px;
+    color: #FAFAFA;
+}
+
+.new-tag-div {
+    background: rgba(0, 255, 102, 1);
+}
+
+.item-card-details {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0px;
+    gap: 8px;
+    width: 201px;
+    height: 84px;
+}
+
+.favourite-div {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    width: 34px;
+    height: 76px;
+    margin: 0;
+    margin-bottom: 150px;
+    margin-right: 20px
+}
+
+.image-favourite-div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 40px;
+    background-color: white;
+    padding: 10px;
+}
+
+.like-image {
+    width: 30px;
+    height: 30px;
+}
+
+.item-name-text {
+    width: 201px;
+    height: 24px;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    color: #000000;
+    margin:0;
+}
+
+.original-price-text {
+    width: 37px;
+    height: 24px;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    text-decoration-line: line-through;
+    color: #000000;
+    opacity: 0.5;
+    margin: 0
+}
+
+
+.item-review {
+    text-decoration-line: none;
+}
+
+.item-price-section-div {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    padding: 0px;
+    gap: 12px;
+    width: 85px;
+    height: 24px;
+}
+
+.item-ratings-div {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 0px;
+    gap: 8px;
+    width: 140px;
+    height: 20px;
+}
+
+.stars-div {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    padding: 0px;
+    width: 100px;
+    height: 20px;
+    margin: 0;
+}
