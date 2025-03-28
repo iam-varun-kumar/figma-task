@@ -4,15 +4,17 @@ import searchicon from '../../assets/searchicon.svg'
 import wishlist from '../../assets/wishlist.svg'
 import cart from '../../assets/cart.svg'
 import user from '../../assets/user.svg'
-import { useNavigate } from "react-router-dom"
+import { useLocation, useNavigate } from "react-router-dom"
 
 const Header = () => {
   const navigate = useNavigate();
+  const location = useLocation();
   const handleclick = () => {
       navigate('/cart');
   }
+  const showProfileIcon = location.pathname === '/cart' || location.pathname === '/checkout'
+  const headerListItems = ["Home", "Contact", "About", "Signup"]
 
-    const headerListItems = ["Home", "Contact", "About", "Signup"]
   return (
     <>
       <HeaderBox>
@@ -42,7 +44,7 @@ const Header = () => {
             <CartBox onClick={handleclick}>
               <CartImage src={cart} alt='cart' />
             </CartBox>
-            <UserIcon src={user} alt='user' />
+            {showProfileIcon && <UserIcon src={user} alt='user' />}
           </IconList>
         </HeaderIconSection>
       </HeaderBox>
