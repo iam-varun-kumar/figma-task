@@ -31,7 +31,7 @@ export const HeaderIconSection = styled.div`
     flex-direction: row;
     align-items: center;
     padding: 0px;
-    gap: 24px;
+    gap: 10px;
     width: 347px;
     height: 38px;
     flex: none;
@@ -78,7 +78,7 @@ export const HeaderSearchBox = styled.div`
     align-items: center;
     padding: 7px 12px 7px 20px;
     gap: 10px;
-    width: 243px;
+    width: 240px;
     height: 38px;
     background: #F5F5F5;
     border-radius: 4px;
